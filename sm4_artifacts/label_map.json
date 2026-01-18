@@ -1,0 +1,12 @@
+{
+  "clip_classes": [
+    "Ink",
+    "Printer",
+    "Toner"
+  ],
+  "clip_class_to_idx": {
+    "Ink": 0,
+    "Printer": 1,
+    "Toner": 2
+  }
+}
