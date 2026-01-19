@@ -212,7 +212,6 @@ demo = gr.Interface(
         "Upload/paste an image → predict category → retrieve Top-5 similar Singink products using CLIP embeddings. "
         "If `GEMINI_API_KEY` is set in Space Secrets, GenAI will generate an explanation + recommendation."
     ),
-    allow_flagging="never",
 )
 
 if __name__ == "__main__":
